@@ -6,7 +6,6 @@
 .links { max-width: 260px; }
 .social { justify-content: end; }
 .links a:hover, .social a:hover { color: var(--gold); }
-.copyright { grid-column: 1 / -1; border-top: 1px solid var(--border); padding-top: 18px; }
 @media (max-width: 720px) {
   .inner { grid-template-columns: 1fr; gap: 24px; }
   .social { justify-content: start; }

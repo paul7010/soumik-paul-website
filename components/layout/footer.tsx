@@ -21,7 +21,6 @@ export function Footer() {
           {profile.github !== "[ADD GITHUB URL]" && <a href={profile.github} target="_blank" rel="noreferrer">GitHub</a>}
           {profile.email !== "[ADD PROFESSIONAL EMAIL]" && <a href={`mailto:${profile.email}`}>Email</a>}
         </div>
-        <p className={styles.copyright}>© 2026 Soumik Paul</p>
       </div>
     </footer>
   );

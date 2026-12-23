@@ -10,7 +10,7 @@ export default function Home() {
         <div>
           <h1>{profile.name}</h1>
           <p className={styles.position}>
-            Electronics &amp; Communication Engineering student at VIT-AP
+            Electronics &amp; Communication Engineering student at Vellore Institute of Technology - AP
           </p>
           <p className={styles.intro}>
             Interested in technology, business and leadership.
