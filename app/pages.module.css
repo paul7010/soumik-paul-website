@@ -1,0 +1,42 @@
+.bioGrid { display: grid; grid-template-columns: 180px 1fr; gap: 48px; padding: 64px 0; }
+.bioGrid h2 { margin: 0; font-size: 28px; }
+.prose { max-width: 760px; color: var(--charcoal); }
+.prose p { margin-bottom: 22px; }
+.principles { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.principle { min-height: 180px; border-right: 1px solid var(--border); padding: 28px 24px; }
+.principle:last-child { border-right: 0; }
+.principle h3 { margin: 0 0 10px; font-size: 18px; }
+.principle p { margin: 0; color: var(--muted); font-size: 14px; }
+.timeline { border-top: 1px solid var(--border); }
+.timelineEntry { display: grid; grid-template-columns: 250px 1fr; gap: 48px; border-bottom: 1px solid var(--border); padding: 42px 0; }
+.timelineEntry h2 { margin: 6px 0 8px; font-size: 24px; }
+.period { color: var(--muted); font-size: 13px; }
+.detail h3 { margin: 24px 0 8px; font-family: Inter, sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; }
+.detail p { color: var(--muted); }
+.detail ul { margin: 8px 0 0; padding-left: 18px; }
+.detail li { margin: 6px 0; }
+.projectFilters { display: flex; flex-wrap: wrap; gap: 8px; border-bottom: 1px solid var(--border); padding-bottom: 20px; }
+.filter { border: 1px solid var(--border); background: white; color: var(--muted); padding: 7px 10px; font-size: 13px; }
+.projectList { border-top: 1px solid var(--border); }
+.projectEntry { display: grid; grid-template-columns: 220px 1fr; gap: 48px; border-bottom: 1px solid var(--border); padding: 36px 0; scroll-margin-top: 100px; }
+.projectEntry h2 { margin: 8px 0 0; font-size: 24px; }
+.projectEntry h3 { margin: 16px 0 6px; font-family: Inter, sans-serif; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.projectEntry p { margin: 0; color: var(--muted); }
+.contactGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; padding: 64px 0; }
+.contactList { border-top: 1px solid var(--border); }
+.contactRow { display: grid; grid-template-columns: 120px 1fr; border-bottom: 1px solid var(--border); padding: 18px 0; }
+.contactRow span:first-child { color: var(--muted); font-size: 13px; }
+.journalGrid { display: grid; grid-template-columns: repeat(3, 1fr); }
+.journalEntry { min-height: 260px; border-top: 1px solid var(--border); border-right: 1px solid var(--border); padding: 28px 24px; }
+.journalEntry:first-child { border-left: 1px solid var(--border); }
+.journalEntry h2 { margin: 10px 0; font-size: 22px; }
+.journalEntry p { color: var(--muted); }
+.resumeActions { display: flex; gap: 12px; margin-top: 28px; }
+.button { display: inline-flex; border: 1px solid var(--navy); background: var(--navy); color: white; padding: 10px 16px; font-size: 13px; font-weight: 700; }
+.buttonSecondary { background: white; color: var(--navy); }
+@media (max-width: 720px) {
+  .bioGrid, .timelineEntry, .projectEntry, .contactGrid { grid-template-columns: 1fr; gap: 24px; }
+  .principles, .journalGrid { grid-template-columns: 1fr; }
+  .principle { border-right: 0; border-bottom: 1px solid var(--border); }
+  .principle:last-child { border-bottom: 0; }
+}
