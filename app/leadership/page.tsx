@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { leadershipEntries } from "@/data/leadership";
 import styles from "../editorial.module.css";
 
@@ -13,7 +14,17 @@ export default function LeadershipPage() {
           {leadershipEntries.map((entry) => (
             <article className={styles.entry} key={entry.organisation}>
               <span className={styles.meta}>{entry.role} · {entry.period}</span>
-              <h2>{entry.organisation}</h2>
+              <div className={styles.organizationHeading}>
+                <Image
+                  className={styles.organizationLogo}
+                  src={entry.logo}
+                  alt={entry.logoAlt}
+                  width={160}
+                  height={64}
+                  unoptimized
+                />
+                <h2>{entry.organisation}</h2>
+              </div>
               <p>{entry.context}</p>
               <ul>{entry.responsibilities.map((item) => <li key={item}>{item}</li>)}</ul>
               <p><a href={`/leadership/${entry.slug}`}>Read more</a></p>

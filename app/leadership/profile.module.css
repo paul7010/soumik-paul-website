@@ -28,10 +28,10 @@
 
 .heroInner {
   display: grid;
-  grid-template-columns: 1fr 340px;
-  min-height: 470px;
+  grid-template-columns: 160px 1fr;
+  min-height: 340px;
   align-items: center;
-  gap: 72px;
+  gap: 48px;
   padding-top: 48px;
   padding-bottom: 48px;
 }
@@ -54,17 +54,19 @@
   line-height: 1.45;
 }
 
-.portrait {
-  aspect-ratio: 1 / 1.08;
+.logoFrame {
   display: grid;
-  width: 100%;
+  width: 160px;
+  min-height: 120px;
   place-items: center;
-  background: #080d13;
-  color: var(--white);
-  font-family: Georgia, serif;
-  font-size: 72px;
-  font-weight: 700;
-  letter-spacing: -0.04em;
+}
+
+.logoFrame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 120px;
+  object-fit: contain;
 }
 
 .statement {
@@ -129,8 +131,8 @@
 
 @media (max-width: 900px) {
   .heroInner {
-    grid-template-columns: 1fr 240px;
-    min-height: 390px;
+    grid-template-columns: 130px 1fr;
+    min-height: 300px;
     gap: 36px;
   }
 
@@ -146,14 +148,23 @@
   }
 
   .heroInner {
-    grid-template-columns: 1fr;
+    grid-template-columns: 72px 1fr;
     min-height: 0;
-    gap: 32px;
+    gap: 18px;
     padding-top: 44px;
   }
 
-  .portrait {
-    width: min(220px, 70%);
+  .logoFrame {
+    width: 72px;
+    min-height: 64px;
+  }
+
+  .logoFrame img {
+    max-height: 64px;
+  }
+
+  .identity h1 {
+    font-size: clamp(30px, 8vw, 44px);
   }
 
   .statement {

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { leadershipEntries } from "@/data/leadership";
 import styles from "../profile.module.css";
@@ -41,12 +42,18 @@ export default async function LeadershipProfilePage({ params }: Props) {
 
       <header className={styles.profileHero}>
         <div className={`container ${styles.heroInner}`}>
+          <div className={styles.logoFrame}>
+            <Image
+              src={entry.logo}
+              alt={entry.logoAlt}
+              width={280}
+              height={200}
+              unoptimized
+            />
+          </div>
           <div className={styles.identity}>
             <h1>{entry.organisation}</h1>
             <p>{entry.role}{entry.period.startsWith("[") ? "" : `, ${entry.period}`}</p>
-          </div>
-          <div className={styles.portrait} aria-label={`${entry.organisation} portrait placeholder`}>
-            <span>{entry.initials}</span>
           </div>
         </div>
       </header>

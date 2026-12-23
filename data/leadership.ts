@@ -6,6 +6,8 @@ export const leadershipEntries = [
     period: "July 2026 – Present",
     context: "Technical community leadership",
     initials: "WIE",
+    logo: "/images/ieee-wie-logo.svg",
+    logoAlt: "IEEE Women in Engineering logo",
     biography: [
       "Contributing to the founding and strategic development of IEEE WIE at VIT-AP.",
       "Supporting technical empowerment, mentorship, industry engagement and professional development within an inclusive STEM community.",
@@ -24,6 +26,8 @@ export const leadershipEntries = [
     period: "June 2026 – October 2026",
     context: "Organisational leadership and student entrepreneurship",
     initials: "EC",
+    logo: "/images/entre-club-logo.svg",
+    logoAlt: "Entrepreneurship Club VIT-AP logo",
     biography: [
       "Led organisational execution across university stakeholder engagement, approvals, logistics and entrepreneurship programmes.",
       "Coordinated major initiatives including ILLUMINATE Workshop and Eureka Pitching Competition while supporting the club's NEC 2026 team.",
@@ -42,6 +46,8 @@ export const leadershipEntries = [
     period: "April 2026 – October 2026",
     context: "Cultural organisation leadership",
     initials: "BA",
+    logo: "/images/bongojo-logo.svg",
+    logoAlt: "Bongojo logo",
     biography: [
       "Revitalised Bongojo through organisational rebuilding, campus outreach and a stronger operational structure.",
       "Led cross-functional teams spanning events, marketing, design, public relations and research and documentation.",
