@@ -78,13 +78,25 @@ export default async function LeadershipProfilePage({ params }: Props) {
             </div>
             <div>
               <h3>Context and metrics</h3>
-              <p>{entry.metrics}</p>
+              <ul>
+                {entry.metrics.map((metric) => (
+                  <li key={metric}>{metric}</li>
+                ))}
+              </ul>
             </div>
             <div>
               <h3>Lessons and reflection</h3>
-              <p>
-                <span className="placeholder">[ADD FIRST-PERSON LESSONS AFTER VERIFICATION]</span>
-              </p>
+              {entry.reflection.length > 0 ? (
+                <ul>
+                  {entry.reflection.map((lesson) => (
+                    <li key={lesson}>{lesson}</li>
+                  ))}
+                </ul>
+              ) : (
+                <p>
+                  <span className="placeholder">[ADD FIRST-PERSON LESSONS AFTER VERIFICATION]</span>
+                </p>
+              )}
             </div>
           </div>
         </div>
