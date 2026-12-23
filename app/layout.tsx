@@ -1,7 +1,19 @@
 import type { Metadata } from "next";
+import { Inter, Libre_Baskerville } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+});
+
+const libreBaskerville = Libre_Baskerville({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--font-libre-baskerville",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://soumikpaul.in"),
@@ -24,7 +36,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${inter.variable} ${libreBaskerville.variable}`}>
       <body>
         <Navbar />
         <main id="main-content">{children}</main>

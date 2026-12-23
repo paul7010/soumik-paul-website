@@ -1,8 +1,8 @@
 .header { position: sticky; z-index: 30; top: 0; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--border); }
 .nav { display: flex; height: 76px; align-items: center; justify-content: space-between; }
-.brand { color: var(--navy); font-family: Georgia, serif; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
+.brand { color: var(--navy); font-family: var(--font-heading); font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
 .links { display: flex; align-items: center; gap: 24px; }
-.links a { color: var(--charcoal); font-size: 13px; font-weight: 650; }
+.links a { padding: 10px 8px; color: var(--charcoal); font-size: 15px; font-weight: 650; }
 .links a:hover, .links .active { color: var(--navy); border-bottom: 1px solid var(--gold); }
 .menuButton { display: none; border: 0; background: transparent; color: var(--navy); font-weight: 700; }
 .skip { position: absolute; left: -9999px; }
@@ -12,5 +12,5 @@
   .menuButton { display: block; }
   .links { display: none; position: absolute; top: 68px; right: 0; left: 0; align-items: stretch; flex-direction: column; gap: 0; border-bottom: 1px solid var(--border); background: white; padding: 8px 24px 20px; }
   .links.open { display: flex; }
-  .links a { border-bottom: 1px solid var(--border); padding: 12px 0; }
+  .links a { border-bottom: 1px solid var(--border); padding: 14px 0; font-size: 16px; }
 }

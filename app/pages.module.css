@@ -11,7 +11,7 @@
 .timelineEntry { display: grid; grid-template-columns: 250px 1fr; gap: 48px; border-bottom: 1px solid var(--border); padding: 42px 0; }
 .timelineEntry h2 { margin: 6px 0 8px; font-size: 24px; }
 .period { color: var(--muted); font-size: 13px; }
-.detail h3 { margin: 24px 0 8px; font-family: Inter, sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; }
+.detail h3 { margin: 24px 0 8px; font-family: var(--font-heading); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; }
 .detail p { color: var(--muted); }
 .detail ul { margin: 8px 0 0; padding-left: 18px; }
 .detail li { margin: 6px 0; }
@@ -20,7 +20,7 @@
 .projectList { border-top: 1px solid var(--border); }
 .projectEntry { display: grid; grid-template-columns: 220px 1fr; gap: 48px; border-bottom: 1px solid var(--border); padding: 36px 0; scroll-margin-top: 100px; }
 .projectEntry h2 { margin: 8px 0 0; font-size: 24px; }
-.projectEntry h3 { margin: 16px 0 6px; font-family: Inter, sans-serif; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.projectEntry h3 { margin: 16px 0 6px; font-family: var(--font-heading); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
 .projectEntry p { margin: 0; color: var(--muted); }
 .contactGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; padding: 64px 0; }
 .contactList { border-top: 1px solid var(--border); }

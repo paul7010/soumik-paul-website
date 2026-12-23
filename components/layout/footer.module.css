@@ -1,6 +1,6 @@
 .footer { border-top: 1px solid var(--border); background: var(--subtle); }
 .inner { display: grid; grid-template-columns: 1.5fr 1fr auto; gap: 36px; padding-top: 44px; padding-bottom: 44px; }
-.brand { color: var(--navy); font-family: Georgia, serif; font-size: 18px; font-weight: 700; }
+.brand { color: var(--navy); font-family: var(--font-heading); font-size: 18px; font-weight: 700; }
 .inner p { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
 .links, .social { display: flex; align-content: start; flex-wrap: wrap; gap: 10px 18px; font-size: 13px; }
 .links { max-width: 260px; }

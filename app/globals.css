@@ -8,6 +8,8 @@
   --gold: #775b27;
   --subtle: #f6f7f8;
   --white: #ffffff;
+  --font-body: var(--font-inter), sans-serif;
+  --font-heading: var(--font-libre-baskerville), serif;
 }
 
 * { box-sizing: border-box; }
@@ -16,7 +18,7 @@ body {
   margin: 0;
   background: var(--white);
   color: var(--charcoal);
-  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -28,7 +30,7 @@ button, input { font: inherit; }
 h1, h2, h3, h4, p { margin-top: 0; }
 h1, h2, h3 {
   color: var(--navy);
-  font-family: "Libre Baskerville", Georgia, serif;
+  font-family: var(--font-heading);
   font-weight: 600;
   letter-spacing: -0.02em;
 }
@@ -73,7 +75,7 @@ h1, h2, h3 {
   padding: 2px 6px;
   font-size: 13px;
 }
-.article-copy { font-family: Georgia, serif; font-size: 18px; line-height: 1.82; }
+.article-copy { font-family: var(--font-body); font-size: 18px; line-height: 1.82; }
 .article-copy h2, .article-copy h3 { margin-top: 48px; }
 .article-copy a { border-bottom: 1px solid var(--gold); }
 @media (max-width: 720px) {
