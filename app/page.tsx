@@ -75,7 +75,7 @@ export default function Home() {
         </div>
         <div className={styles.experienceGrid}>
           {experiences.slice(0, 3).map((item) => (
-            <article className={styles.experienceCard} key={item.organisation}>
+            <article className={styles.experienceCard} key={`${item.organisation}-${item.role}`}>
               <span className={styles.meta}>{item.role}</span>
               <h3>{item.organisation}</h3>
               <p>{item.description}</p>

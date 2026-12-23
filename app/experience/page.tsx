@@ -11,7 +11,7 @@ export default function ExperiencePage() {
         <div className={styles.inner}>
           <h1>Soumik Paul has experience across technology, entrepreneurship and organisational leadership.</h1>
           {experiences.map((item) => (
-            <article className={styles.entry} key={item.organisation}>
+            <article className={styles.entry} key={`${item.organisation}-${item.role}`}>
               <span className={styles.meta}>{item.role} · {item.period}</span>
               <h2>{item.organisation}</h2>
               <p>{item.description}</p>
