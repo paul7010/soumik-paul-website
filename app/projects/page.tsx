@@ -23,10 +23,12 @@ export default function ProjectsPage() {
               </span>
               <h2>{project.title}</h2>
               <p>{project.overview}</p>
-              {project.technologies && <p><strong>Technologies:</strong> {project.technologies}</p>}
-              <p><strong>Context:</strong> {project.problem}</p>
-              <p><strong>Approach:</strong> {project.approach}</p>
-              <p><strong>Outcome:</strong> {project.outcomes}</p>
+              <ul>
+                {project.technologies && <li><strong>Technologies:</strong> {project.technologies}</li>}
+                <li><strong>Context:</strong> {project.problem}</li>
+                <li><strong>Approach:</strong> {project.approach}</li>
+                <li><strong>Outcome:</strong> {project.outcomes}</li>
+              </ul>
             </article>
           ))}
         </div>
